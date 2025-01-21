@@ -1,1 +1,2 @@
-Welcome to the SYS-265 wiki!
+# Week 1: basic setup
+> This week we did our basic setup four our lab environment. Here I setup four new boxes to our system and create a new forest for an Active directory system. The boxes we used to do this and the setup process are recorded in [lab00](https://github.com/LeoB1um/SYS-265/wiki/Lab00-%E2%80%90-Routing-and-Windows-(basic-setup)).
