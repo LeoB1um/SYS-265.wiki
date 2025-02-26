@@ -1,0 +1,1 @@
+*Holds power button to activate google assistant on phone* "set a reminder to do my wiki pages for sys265." Phone: "alight, setting now."
